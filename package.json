@@ -8,7 +8,7 @@
   "engines": { "node": ">=20" },
   "scripts": {
     "build": "pnpm --filter @open-ui-toolkit/react build && pnpm --filter @open-ui-toolkit/button-demo build",
-    "typecheck": "pnpm --filter @open-ui-toolkit/react typecheck && pnpm --filter @open-ui-toolkit/button-demo typecheck",
+    "typecheck": "pnpm --filter @open-ui-toolkit/react build && pnpm --filter @open-ui-toolkit/react typecheck && pnpm --filter @open-ui-toolkit/button-demo typecheck",
     "test": "pnpm --filter @open-ui-toolkit/react test",
     "dev:demo": "pnpm --filter @open-ui-toolkit/button-demo dev"
   },
