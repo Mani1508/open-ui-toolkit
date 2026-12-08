@@ -2,50 +2,60 @@
 
 Accessible, composable React components for SaaS products and AI-assisted interfaces.
 
-Open UI Toolkit is an open-source component library focused on practical interface patterns: predictable APIs, keyboard support, clear states, and theming that works across product surfaces.
+Open UI Toolkit focuses on practical interface patterns with predictable APIs, keyboard support, clear states, and adaptable theming.
 
 > Early development: APIs may change before the first stable release.
 
-## Goals
-
-- Build accessible components with sensible defaults.
-- Keep APIs small, composable, and easy to adopt.
-- Document keyboard behavior and implementation decisions.
-- Provide examples for common SaaS and AI product workflows.
-
-## Planned components
+## Current components
 
 | Component | Status |
 | --- | --- |
-| Button | Initial implementation |
+| Button | Implemented with primary, secondary, and ghost variants |
 | Alert | Planned |
 | Badge | Planned |
 | Dialog | Planned |
 | Toast | Planned |
 | Tooltip | Planned |
 
-## Development
+## Quick start
 
 Requirements: Node.js 20+ and pnpm 9+.
 
 ```bash
 pnpm install
+pnpm test
 pnpm typecheck
 pnpm build
+pnpm dev:demo
 ```
 
 ## Project structure
 
 ```text
-packages/ui/       Reusable React components
-examples/          Product interface examples
-docs/              Usage and contribution guides
-.github/           CI and contribution templates
+packages/react/       Reusable React components
+examples/button-demo/ Runnable component demo
+examples/ai-assistant/ Planned AI assistant example
+examples/saas-dashboard/ Planned SaaS dashboard example
+docs/                 Usage and contribution guides
+.github/              CI and contribution templates
 ```
+
+## Use the Button
+
+```tsx
+import { Button } from '@open-ui-toolkit/react';
+import '@open-ui-toolkit/react/styles.css';
+
+export function SaveAction() {
+  return <Button variant="primary" onClick={() => console.log('Saved')}>Save changes</Button>;
+}
+```
+
+See [Getting started](docs/getting-started.md) and run the [Button demo](examples/button-demo/README.md).
 
 ## Accessibility
 
-Accessibility is a core requirement, not a follow-up task. Components should support keyboard interaction, visible focus, semantic HTML, and assistive technologies. See [Accessibility](docs/accessibility.md).
+Accessibility is part of the component contract. Components should use semantic HTML, support keyboard interaction, preserve visible focus, and respect reduced-motion preferences. See [Accessibility principles](docs/accessibility.md).
 
 ## Contributing
 
