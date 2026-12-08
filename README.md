@@ -11,7 +11,7 @@ Open UI Toolkit focuses on practical interface patterns with predictable APIs, k
 | Component | Status |
 | --- | --- |
 | Button | Implemented with primary, secondary, and ghost variants |
-| Alert | Planned |
+| Alert | Implemented with info, success, warning, and error variants |
 | Badge | Planned |
 | Dialog | Planned |
 | Toast | Planned |
@@ -33,7 +33,7 @@ pnpm dev:demo
 
 ```text
 packages/react/       Reusable React components
-examples/button-demo/ Runnable component demo
+examples/button-demo/ Runnable component playground
 examples/ai-assistant/ Planned AI assistant example
 examples/saas-dashboard/ Planned SaaS dashboard example
 docs/                 Usage and contribution guides
@@ -51,7 +51,22 @@ export function SaveAction() {
 }
 ```
 
-See [Getting started](docs/getting-started.md) and run the [Button demo](examples/button-demo/README.md).
+## Use the Alert
+
+```tsx
+import { Alert } from '@open-ui-toolkit/react';
+import '@open-ui-toolkit/react/styles.css';
+
+export function SaveNotice() {
+  return (
+    <Alert variant="success" title="Changes saved">
+      Your settings are up to date.
+    </Alert>
+  );
+}
+```
+
+See [Getting started](docs/getting-started.md), [Alert API](docs/alert.md), and run the [component playground](examples/button-demo/README.md).
 
 ## Accessibility
 
