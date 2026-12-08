@@ -23,6 +23,7 @@ p { color: #5b6577; line-height: 1.6; }
 .demo-panel { background: #fff; border: 1px solid #e3e7ee; border-radius: 16px; margin: 18px 0; padding: 26px; }
 .button-row { align-items: center; display: flex; flex-wrap: wrap; gap: 12px; margin: 24px 0; }
 .demo-output { background: #f4f6fa; border-radius: 8px; color: #34445e; display: block; min-height: 42px; padding: 12px 14px; }
+.alert-stack { display: grid; gap: 12px; margin: 24px 0; }
 pre { background: #111827; border-radius: 10px; color: #e5e7eb; line-height: 1.7; overflow-x: auto; padding: 18px; }
 footer { color: #778195; font-size: 0.82rem; padding: 20px 2px; }
 
