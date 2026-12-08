@@ -1,0 +1,15 @@
+{
+  "name": "open-ui-toolkit",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Accessible React components for SaaS and AI interfaces",
+  "license": "MIT",
+  "packageManager": "pnpm@9.15.0",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "pnpm --filter @open-ui-toolkit/react build",
+    "typecheck": "pnpm --filter @open-ui-toolkit/react typecheck",
+    "lint": "pnpm --filter @open-ui-toolkit/react lint"
+  },
+  "devDependencies": { "prettier": "^3.4.2", "typescript": "^5.7.2" }
+}
