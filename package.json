@@ -7,9 +7,13 @@
   "packageManager": "pnpm@9.15.0",
   "engines": { "node": ">=20" },
   "scripts": {
-    "build": "pnpm --filter @open-ui-toolkit/react build",
-    "typecheck": "pnpm --filter @open-ui-toolkit/react typecheck",
-    "lint": "pnpm --filter @open-ui-toolkit/react lint"
+    "build": "pnpm --filter @open-ui-toolkit/react build && pnpm --filter @open-ui-toolkit/button-demo build",
+    "typecheck": "pnpm --filter @open-ui-toolkit/react typecheck && pnpm --filter @open-ui-toolkit/button-demo typecheck",
+    "test": "pnpm --filter @open-ui-toolkit/react test",
+    "dev:demo": "pnpm --filter @open-ui-toolkit/button-demo dev"
   },
-  "devDependencies": { "prettier": "^3.4.2", "typescript": "^5.7.2" }
+  "devDependencies": {
+    "prettier": "^3.4.2",
+    "typescript": "^5.7.2"
+  }
 }
