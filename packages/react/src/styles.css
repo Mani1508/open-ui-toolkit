@@ -1,0 +1,63 @@
+:root {
+  --oui-font-family: inherit;
+  --oui-control-radius: 0.5rem;
+  --oui-focus-ring: 0 0 0 3px rgb(59 130 246 / 35%);
+  --oui-primary-bg: #1d4ed8;
+  --oui-primary-fg: #ffffff;
+  --oui-secondary-bg: #ffffff;
+  --oui-secondary-fg: #1f2937;
+  --oui-border: #d1d5db;
+}
+
+.oui-button {
+  align-items: center;
+  border: 1px solid transparent;
+  border-radius: var(--oui-control-radius);
+  cursor: pointer;
+  display: inline-flex;
+  font: inherit;
+  font-family: var(--oui-font-family);
+  gap: 0.5rem;
+  justify-content: center;
+  line-height: 1.25;
+  min-height: 2.5rem;
+  padding: 0.625rem 0.875rem;
+  transition: background-color 120ms ease, border-color 120ms ease;
+}
+
+.oui-button:focus-visible {
+  outline: none;
+  box-shadow: var(--oui-focus-ring);
+}
+
+.oui-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+.oui-button--primary {
+  background: var(--oui-primary-bg);
+  color: var(--oui-primary-fg);
+}
+
+.oui-button--secondary {
+  background: var(--oui-secondary-bg);
+  border-color: var(--oui-border);
+  color: var(--oui-secondary-fg);
+}
+
+.oui-button--ghost {
+  background: transparent;
+  color: inherit;
+}
+
+.oui-button__icon {
+  align-items: center;
+  display: inline-flex;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .oui-button {
+    transition: none;
+  }
+}
